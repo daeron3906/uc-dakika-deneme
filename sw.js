@@ -1,0 +1,6 @@
+// Önce ağ, bağlantı yoksa son kopya. Dosya listesi ve sürüm derlemede yazılır (vite.config.ts).
+const C = 'uc-dakika-45f951a3', FILES = ["./","./manifest.webmanifest","./icon-192.png","./assets/index-CTuD-RtB.js","./assets/index-DpFmD538.css","./assets/onest-latin-ext-wght-normal-CsKv2t6p.woff2","./assets/onest-latin-wght-normal-BQU5jOw5.woff2","./assets/web-BsuGCDxh.js","./assets/web-CaOZgapK.js","./assets/web-CRprfzD2.js","./assets/web-DRmzcZ_r.js","./assets/web-iSOh1bGp.js"];
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); });
+self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith('uc-dakika-') && k !== C) await caches.delete(k); await self.clients.claim(); })()));
+self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const k = r.clone(); e.waitUntil(caches.open(C).then(c => c.put(e.request, k))); } return r; }).catch(async () => (await caches.match(e.request)) || (e.request.mode === 'navigate' && await caches.match('./')) || Response.error())); });
