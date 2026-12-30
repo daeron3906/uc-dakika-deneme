@@ -1,0 +1,18 @@
+bul.onnx, oku.onnx: PaddleOCR PP-OCRv6_small, (c) PaddlePaddle Authors, Apache License 2.0
+  https://huggingface.co/PaddlePaddle  Değişiklik: oku.onnx çıktısı Türkçe karakterlere indirildi.
+  Lisans metni: https://www.apache.org/licenses/LICENSE-2.0
+sozluk.txt: FrequencyWords (Hermit Dave), OpenSubtitles 2018, CC BY-SA 4.0
+  https://github.com/hermitdave/FrequencyWords  Değişiklik: en sık 300.000 Türkçe kelime, sıklıklar yuvarlandı; Tatoeba cümlelerinde geçmeyen kelimeler geriye alındı. Bu dosya da CC BY-SA 4.0 ile paylaşılır.
+  Lisans metni: https://creativecommons.org/licenses/by-sa/4.0/
+Çalıştırıcı: ONNX Runtime Web, (c) Microsoft, MIT
+
+oku.onnx ayrıca aşağıdaki kaynaklarla eğitildi (görüntüler satırlara ayrıldı, bozuldu ve bir bölümüne Türkçe harf işaretleri eklendi; kaynakların kendisi uygulamada yer almaz):
+ScaDS.AI German Line- and Word-Level Handwriting Dataset, Thomas Burghardt, Ahmad Alzin, 2026, CC BY 4.0
+  https://doi.org/10.5281/zenodo.18301532
+GNHK: A Dataset for English Handwriting in the Wild, Alex W. C. Lee, Jonathan Chung, Marco Lee (GoodNotes), 2021, CC BY 4.0
+  https://www.goodnotes.com/gnhk
+German handwriting, FH-SWF, Academic Free License 3.0
+  https://huggingface.co/datasets/fhswf/german_handwriting
+Tatoeba Türkçe cümleleri, CC BY 2.0 FR
+  https://tatoeba.org
+El yazısı görünümlü yazı tipleri: Google Fonts (SIL Open Font License ve diğer açık lisanslar)
